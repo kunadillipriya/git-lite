@@ -1,0 +1,3 @@
+# Ignore local VCS metadata database
+.vcs/
+*.aof

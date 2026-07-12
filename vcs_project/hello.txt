@@ -1,0 +1,3 @@
+Hello from the custom version control system!
+This is our first staged file.
+We have now updated this file to test versioning!
